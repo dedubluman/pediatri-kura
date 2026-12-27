@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/api/room", "destination": "https://pediatri-kura-api-2027.netlify.app/api/room" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      {"key": "X-Robots-Tag", "value": "noindex, nofollow"},
+      {"key": "Referrer-Policy", "value": "no-referrer"},
+      {"key": "X-Content-Type-Options", "value": "nosniff"}
+    ]}
+  ]
+}
